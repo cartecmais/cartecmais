@@ -5,6 +5,7 @@
 </picture>
 
 <br>
+<br>
 
 Graduado em **Data Science pela FIAP**, com base prática anterior em infraestrutura de TI e operações. Desenvolvo projetos de análise de dados, engenharia analítica, BI e modelagem preditiva tratados com critério de produção: saneamento auditável, validação metodológica sem atalhos e documentação reproduzível.
 
