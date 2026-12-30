@@ -14,16 +14,16 @@ Graduado em **Data Science pela FIAP**, com base prática anterior em infraestru
 ### Projetos em destaque
 
 - **[Mega-Sena Analytics](https://github.com/cartecmais/mega-sena-analytics)** · [App ao vivo](https://mega-sena-analytics.streamlit.app/)<br>
-  Análise estatística de 3.099 concursos oficiais da Caixa (1996 a 2026) com ETL agendado via GitHub Actions, testes em Pytest, Teste Qui-Quadrado e simulação Walk-Forward em Streamlit.
+  Análise estatística de 3.099 concursos oficiais da Caixa (1996 a 2026) com ETL validado em Parquet, CI via GitHub Actions (Pytest e contrato de qualidade), Teste Qui-Quadrado e simulação Walk-Forward em Streamlit.
 
 - **[ETL e Modelagem Analítica no Power BI](https://github.com/cartecmais/powerbi-etl-modelagem-petshop)** · [White Paper (PDF)](https://github.com/cartecmais/powerbi-etl-modelagem-petshop/blob/main/White%20Paper%20-%20ETL%20e%20Modelagem%20Anal%C3%ADtica%20no%20Power%20BI%20%28Caso%20Pet%20Shop%29.pdf)<br>
   Arquitetura Medallion 100% em Linguagem M e DAX sobre 250 mil vendas (`.pbip`), com quarentena auditável (+R$ 8,52 milhões de ruído interceptado), carga reduzida de mais de 6 min para ~33 s e compressão VertiPaq de 94,5% (1,96 MB).
 
-- **[Previsão Semanal de Vendas no E-Commerce](https://github.com/cartecmais/modelo_preditivo_vendas)**<br>
+- **[Previsão Semanal de Vendas no E-Commerce](https://github.com/cartecmais/modelo_preditivo_vendas)** · [Relatório Técnico (PDF)](https://github.com/cartecmais/modelo_preditivo_vendas/blob/main/docs/Relat%C3%B3rio%20T%C3%A9cnico%20-%20Previs%C3%A3o%20de%20Demanda%20e%20An%C3%A1lise%20Preditiva.pdf)<br>
   Série temporal semanal para horizontes diretos de 1 a 5 semanas com estimador `SeasonalResidualRidge` + harmônicos de Fourier (`K=4`), validação aninhada sem vazamento temporal (`sMAPE 3,35%`, `Skill Score +66,58%`) e gráficos acessíveis Okabe-Ito.
 
-- **[FluxSUS (DATASUS + INMET)](https://github.com/cartecmais/fiap-gs2-datatrust-2026)**<br>
-  Previsão de internações hospitalares do SUS integrada a mais de 500 estações climáticas do INMET (2008 a 2026), com validação temporal reduzindo o MAE de 1.762 para 1.452 (`MAPE 5,6%`) em dashboard Streamlit.
+- **[FluxSUS (DATASUS + INMET)](https://github.com/cartecmais/fiap-gs2-datatrust-2026)** · [App ao vivo](https://fluxsus.streamlit.app/)<br>
+  Previsão de internações do SUS integrada a mais de 500 estações do INMET (2008 a 2026), com Ridge Proporcional + Referência Sazonal (`MAE 1.215,4`, `MAPE 3,88%`, superior em 25 de 27 UFs) e verificação automatizada por camadas.
 
 <br>
 
